@@ -1,0 +1,6 @@
+body { font-family: Arial, sans-serif; width: 360px; padding: 12px; }
+h2 { margin-top:0; }
+#article { margin: 8px 0; background:#f7f7f7; padding:8px; border-radius:6px; }
+#checkBtn { padding:8px 12px; margin:8px 0; }
+#verdict { font-weight:700; margin:6px 0; }
+#matches { margin-top:8px; font-size:0.9em; color:#444; }

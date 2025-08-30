@@ -1,0 +1,7 @@
+fastapi
+uvicorn[standard]
+transformers>=4.0
+sentence-transformers
+torch   # or specify CPU/CUDA wheel as appropriate
+pandas
+numpy

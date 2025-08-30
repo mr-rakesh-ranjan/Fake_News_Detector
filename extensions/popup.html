@@ -1,0 +1,30 @@
+<!doctype html>
+<html>
+
+<head>
+    <meta charset="utf-8" />
+    <title>Fake News Detector</title>
+    <link rel="stylesheet" href="popup.css" />
+</head>
+
+<body>
+    <div id="app">
+        <h2>Fake News Detector</h2>
+        <div id="status">Loading article...</div>
+        <div id="article">
+            <strong id="title"></strong>
+            <p id="snippet"></p>
+        </div>
+        <button id="checkBtn">Check article</button>
+        <div id="result" style="display:none;">
+            <h3>Result</h3>
+            <div id="verdict"></div>
+            <div id="explain"></div>
+            <div id="matches"></div>
+        </div>
+        <small>Backend: http://localhost:8000</small>
+    </div>
+    <script src="popup.js"></script>
+</body>
+
+</html>
